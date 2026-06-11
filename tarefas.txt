@@ -1,3 +1,4 @@
 comprar pâo
 Estudar git
 fazer exercicios
+-ler documentação versionamento
