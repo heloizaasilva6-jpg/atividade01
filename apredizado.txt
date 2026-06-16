@@ -1,0 +1,16 @@
+ Inicializa um repositório com git init
+ adicionar arquivos com git add
+ salvar alterações com git commit
+ visualizar informações de commits com git show
+ comparar mudanças nos arquivos usando git diff
+
+
+
+Inicializa um repositório com git init
+ adicionar arquivos com git add
+ salvar alterações com git commit
+ visualizar informações de commits com git show
+ ver o histórico de versões com git log comparar mudanças nos arquivos usando git diff.Inicializa um repositório com git init    
+ adicionar arquivos com git add
+ salvar alterações com git commit
+ visualizar informações de commits com git show ver o histórico de versões com git log                                                                                comparar mudanças nos arquivos usando git diff.Inicializa um repositório com git init                                 adicionar arquivos com git add                                                                                        salvar alterações com git commit                                                                                      visualizar informações de commits com git show                                                                        ver o histórico de versões com git log                                                                                comparar mudanças nos arquivos usando git diff.#        
